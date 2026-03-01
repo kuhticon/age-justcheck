@@ -1,3 +1,5 @@
+DUBI DUBI DAPDAP DUBIDUBI DIPDIP. RANDOM TEXT LANG PARA MAGING EXAMPLE.
+
 <p align="center">
     <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://github.com/FiloSottile/age/blob/main/logo/logo_white.svg">
